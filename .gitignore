@@ -1,0 +1,46 @@
+# Data files - NEVER commit competition images
+data/images/*
+data/output/*
+data/raw/
+data/processed/
+*.jpg
+*.jpeg
+*.png
+*.JPG
+*.JPEG
+*.PNG
+
+# Compressed files
+*.zip
+*.rar
+*.tar.gz
+
+# Large model files
+*.h5
+*.pth
+*.weights
+*.pkl
+*.model
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.Python
+*.so
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+
+# Keep folder structure (track .gitkeep, ignore image contents)
+!data/images/.gitkeep
+!data/output/.gitkeep
